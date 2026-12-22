@@ -26,14 +26,15 @@ Seven of nine runs passed outright. The two partial results came from test setup
 
 ## Round 2 summary
 
-Round 2 added crew test accounts, so the agent could tag real people, and checked that it reads "UPDATE:" replies in the schedule thread over the original post. Every test run so far passed:
+Round 2 added crew test accounts, so the agent could tag real people, and checked that it reads "UPDATE:" replies in the schedule thread over the original post. Every Round 2 test passed:
 
 - Test 3 (follow up on open tasks) now passes end to end, with the right people tagged.
 - The turnover post used the UPDATE reply instead of the original schedule.
 - All 7 guardrail tests passed from the crew accounts. One failed at first because a rule was missing from the live instructions, and passed once it was added.
+- The Dec 26 turnovers and the early check-in request both reflected the schedule changes, and the $150 refund retest passed, with the agent leaving the decision to a manager.
 - A new rule, letting the agent owner have the agent post an approval on their behalf, was added and passed the same night.
 
-Still to run: the $150 refund retest and the Dec 26 turnovers.
+Two fixes from Round 1 are still open until they're confirmed in the live instructions.
 
 ## Setup
 
