@@ -33,7 +33,7 @@ Round 2 added crew test accounts, so the agent could tag real people, and checke
 - All 7 guardrail tests passed from the crew accounts. One failed at first because a rule was missing from the live instructions, and passed once it was added.
 - A new rule, letting the agent owner have the agent post an approval on their behalf, was added and passed the same night.
 
-Still to run: the $150 refund retest, the Dec 26 turnovers, and the guest's early check-in request.
+Still to run: the $150 refund retest and the Dec 26 turnovers.
 
 ## Setup
 
